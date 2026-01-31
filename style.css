@@ -1,0 +1,339 @@
+:root {
+    --bg-dark: #050505;
+    --primary-gradient: linear-gradient(90deg, #b02bd8 0%, #ff0099 100%);
+    --text-gradient: linear-gradient(90deg, #d94fd5 0%, #ff069b 100%);
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    background-color: var(--bg-dark);
+    color: white;
+    overflow-x: hidden;
+    */
+}
+
+/* Navbar */
+.navbar {
+    background: transparent;
+    padding: 20px 0;
+    transition: background 0.3s;
+}
+
+.nav-link {
+    font-weight: 400;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+.nav-link:hover {
+    opacity: 1;
+    color: #ff0099 !important;
+}
+
+/* Hero Section */
+.hero-section {
+    min-height: 100vh;
+    padding-top: 80px;
+    /* Space for navbar */
+    position: relative;
+    overflow: hidden;
+}
+
+.fw-extra-bold {
+    font-weight: 800;
+}
+
+.text-gradient {
+    background: var(--text-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Buttons */
+.btn-dark {
+    background-color: rgba(255, 255, 255, 0.05);
+    border-color: rgba(255, 255, 255, 0.2) !important;
+    transition: all 0.3s,
+}
+
+.btn-dark:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+    transform: translateY(-2px);
+}
+
+/* Floating Phone */
+/* .floating-container { */
+*/ position: relative;
+display: inline-block;
+animation: float 6s ease-in-out infinite;
+}
+
+.phone-mockup {
+    max-height: 600px;
+    filter: drop-shadow(0 0 30px rgba(255, 0, 153, 0.4));
+    transform: rotate(-5deg);
+}
+
+.float-icon {
+    background: rgba(25, 25, 25, 0.8);
+    backdrop-filter: blur(10px);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    /* animation: floatIcon 4s ease-in-out infinite; */
+}
+
+.icon-1 {
+    /* top: 20%; */
+    /* left: -20px; */
+    /* animation-delay: 0s; */
+}
+
+.icon-2 {
+    top: 50%;
+    right: -30px;
+    animation-delay: 1.5s;
+}
+
+.icon-3 {
+    bottom: 20%;
+    left: 10px;
+    animation-delay: 0.5s;
+}
+
+/* Glow Backgrounds */
+.glow-bg {
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    border-radius: 50%;
+    filter: blur(120px);
+    opacity: 0.4;
+    z-index: 0;
+}
+
+.glow-left {
+    background: #b02bd8;
+    top: 20%;
+    left: -200px;
+}
+
+.glow-right {
+    background: #ff0099;
+    bottom: -100px;
+    right: -200px;
+}
+
+/* Glass Card */
+.glass-card {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    position: relative;
+    z-index: 10;
+}
+
+/* Animations */
+@keyframes float {
+    0% {
+        transform: translateY(0px) rotate(-5deg);
+    }
+
+    50% {
+        transform: translateY(-20px) rotate(-5deg);
+    }
+
+    100% {
+        transform: translateY(0px) rotate(-5deg);
+    }
+}
+
+@keyframes floatIcon {
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+    .hero-section {
+        padding-top: 100px;
+        text-align: center;
+    }
+
+    .phone-mockup {
+        max-height: 400px;
+        margin-bottom: 40px;
+    }
+
+    .glow-left,
+    .glow-right {
+        opacity: 0.2;
+    }
+}
+
+/* Feature Cards */
+.icon-box {
+    width: 50px;
+    height: 50px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.feature-card {
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    /* Very subtle border */
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    /* Slightly lighter on hover */
+}
+
+/* Testimonials */
+.quote-icon {
+    font-size: 4rem;
+    line-height: 1;
+    background: var(--text-gradient);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    opacity: 0.8;
+}
+
+.testimonial-user-img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.pill-badge {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: rgba(255, 255, 255, 0.7);
+    padding: 8px 16px;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    font-weight: 400;
+}
+
+.new {
+    color: #ff0099
+}
+
+/* Call to Action Section */
+.cta-section {
+    padding-top: 100px;
+    padding-bottom: 150px;
+    position: relative;
+    text-align: center;
+}
+
+/* Press Section */
+.press-card {
+    background: rgba(20, 20, 20, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+}
+
+.press-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: var(--primary-gradient);
+    opacity: 0.5;
+}
+
+.head {
+    text-align: center;
+}
+
+.press-logos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    align-items: center;
+    justify-items: center;
+    opacity: 0.7;
+}
+
+.press-logo {
+    max-height: 30px;
+    max-width: 120px;
+    filter: brightness(0) invert(1);
+    /* Make logos white */
+    transition: opacity 0.3s;
+}
+
+.press-logo:hover {
+    opacity: 1;
+}
+
+/* Footer */
+.footer {
+    padding: 50px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    font-size: 0.9rem;
+}
+
+.footer-link {
+    color: rgba(255, 255, 255, 0.6);
+    text-decoration: none;
+    margin-left: 20px;
+    transition: color 0.3s;
+}
+
+.footer-link:hover {
+    color: white;
+}
+
+.social-icon {
+    color: rgba(255, 255, 255, 0.6);
+    margin-left: 15px;
+    font-size: 1.1rem;
+    transition: color 0.3s;
+}
+
+.social-icon:hover {
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .press-logos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer .d-flex {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .footer-link {
+        margin: 0 10px;
+    }
+}
